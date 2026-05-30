@@ -1,0 +1,1 @@
+Your project is safely isolated in: C:\movie-recommender\.venv\Scripts\python.exe

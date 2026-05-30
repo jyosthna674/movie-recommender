@@ -1,0 +1,11 @@
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore heavy data sets and serialized binary matrices
+data/*.csv
+models/*.pkl
+
+# Ignore virtual environments
+venv/
+.env
